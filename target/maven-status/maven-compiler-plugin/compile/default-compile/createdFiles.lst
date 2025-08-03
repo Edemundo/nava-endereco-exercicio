@@ -1,0 +1,9 @@
+com\nava\endereco\EnderecoApplication.class
+com\nava\endereco\model\Endereco$EnderecoBuilder.class
+com\nava\endereco\service\EnderecoService.class
+com\nava\endereco\model\EnderecoDto.class
+com\nava\endereco\client\ViaCEPClient.class
+com\nava\endereco\repository\EnderecoRepository.class
+com\nava\endereco\controller\EnderecoController.class
+com\nava\endereco\model\EnderecoDto$EnderecoDtoBuilder.class
+com\nava\endereco\model\Endereco.class
